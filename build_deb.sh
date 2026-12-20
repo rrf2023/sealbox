@@ -7,7 +7,7 @@ ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 cd "$ROOT"
 
 command -v dpkg-deb >/dev/null 2>&1 || { echo "dpkg-deb is required" >&2; exit 1; }
-QT_SITE=".venv/lib/python3.12/site-packages"
+QT_SITE="${QT_SITE:-.venv/lib/python3.12/site-packages}"
 for path in \
     "$QT_SITE/PySide6" \
     "$QT_SITE/shiboken6" \
