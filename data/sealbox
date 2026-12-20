@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+SEALBOX_LIB=/usr/lib/sealbox
+export PYTHONPATH="$SEALBOX_LIB:$SEALBOX_LIB/python3/site-packages${PYTHONPATH:+:$PYTHONPATH}"
+exec /usr/bin/python3 -m sealbox "$@"

@@ -1,0 +1,15 @@
+Source: sealbox
+Section: utils
+Priority: optional
+Maintainer: Sealbox Maintainers <maintainers@example.invalid>
+Build-Depends: dpkg-dev (>= 1.19.0)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: sealbox
+Architecture: amd64
+Depends: ${misc:Depends}, python3 (>= 3.12), python3-nacl, python3-keyring, gnome-keyring, libgl1, libegl1, libxkbcommon0, libdbus-1-3, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-xinerama0, libxcb-xkb1, libxkbcommon-x11-0
+Description: offline signed messaging and multi-mode file encryption
+ Sealbox encrypts messages and files using recipient keys, Argon2id passwords,
+ or both factors. Private identities are protected by an Argon2id/XChaCha20
+ encrypted vault stored in the Secret Service keyring.

@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=Sealbox
+Comment=Offline signed public-key messaging and file encryption
+Exec=sealbox
+Icon=sealbox
+Terminal=false
+Categories=Utility;Security;

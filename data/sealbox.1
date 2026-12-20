@@ -1,0 +1,20 @@
+.TH SEALBOX 1 "December 2026" "Sealbox 1.3.0" "User Commands"
+.SH NAME
+sealbox \- offline signed public-key messaging and file encryption
+.SH SYNOPSIS
+.B sealbox
+.RI [ options ]
+.SH DESCRIPTION
+Sealbox encrypts and signs text messages and encrypts files using recipient public keys, Argon2id passwords, or both factors. Files are processed in authenticated XChaCha20-Poly1305 chunks. The private identity is protected by a master password using Argon2id and XChaCha20-Poly1305, with the encrypted vault stored in GNOME Keyring.
+.SH OPTIONS
+.TP
+.B --version
+Print the application version.
+.TP
+.B --screenshot FILE
+Render the application window and save a PNG image.
+.TP
+.B --self-test FILE
+Run the built-in smoke test and write a JSON report.
+.SH SECURITY
+A working Secret Service keyring is required. Private identity keys are stored in the keyring only as an Argon2id/XChaCha20-Poly1305 encrypted vault. Legacy 1.1.0 identity records are migrated only after the encrypted vault is written and verified.

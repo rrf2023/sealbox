@@ -1,0 +1,40 @@
+sealbox (1.3.0) noble; urgency=medium
+
+  * Add password-only and password-plus-recipient-key text message encryption.
+  * Preserve the existing signed public-key text message format and decoder.
+  * Add secure password generation using Python secrets with selectable character classes.
+  * Standardize password prompts with larger dialogs, visibility controls and optional confirmation.
+  * Add password generator access to identity, backup, file and message password workflows.
+  * Expand documentation for message encryption modes and their security properties.
+
+ -- Sealbox Maintainers <maintainers@example.invalid>  Sat, 19 Dec 2026 15:00:00 +0500
+
+sealbox (1.3.0) noble; urgency=medium
+
+  * Fix Argon2id derivation to use the supported PyNaCl pwhash.argon2id.kdf API.
+  * Apply the same correction to password-based file encryption and identity backups.
+  * Preserve underlying vault creation error details for diagnosis.
+
+ -- Sealbox Maintainers <maintainers@example.invalid>  Fri, 18 Dec 2026 22:15:00 +0000
+
+sealbox (1.2.1) noble; urgency=medium
+
+  * Fix password input dialogs using the PySide6 QLineEdit password echo mode.
+
+ -- Sealbox Maintainers <maintainers@example.invalid>  Fri, 18 Dec 2026 20:55:00 +0000
+
+sealbox (1.2.0) noble; urgency=medium
+
+  * Add Argon2id password-only and two-factor file encryption containers.
+  * Add encrypted identity vault and one-time migration from legacy Keyring records.
+  * Preserve v1 public-key file decryption and encrypted identity backup compatibility.
+
+ -- Sealbox Maintainers <maintainers@example.invalid>  Fri, 18 Dec 2026 18:30:00 +0000
+
+sealbox (1.1.0) noble; urgency=medium
+
+  * Add streaming, hybrid public-key file encryption and authenticated decryption.
+  * Add per-chunk AEAD authentication and Ed25519 sender signatures.
+  * Preserve existing text-message and identity formats.
+
+ -- Sealbox Maintainers <maintainers@example.invalid>  Fri, 18 Dec 2026 12:00:00 +0000

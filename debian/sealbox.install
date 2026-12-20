@@ -1,0 +1,6 @@
+sealbox/*.py usr/lib/sealbox/sealbox
+sealbox/ui/*.py usr/lib/sealbox/sealbox/ui
+data/sealbox usr/bin
+data/sealbox.desktop usr/share/applications
+data/sealbox.1 usr/share/man/man1
+data/icons/hicolor/* usr/share/icons/hicolor
